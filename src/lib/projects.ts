@@ -459,10 +459,10 @@ export const projects: Project[] = [
   },
   {
     id: 'mortlymd',
-    title: 'MORTLY_MD.APP',
+    title: 'MORTIMER_MD.APP',
     category: 'Finance & Real Estate',
     description: 'A free mortgage savings calculator. Estimate the monthly payment, see what it takes to pay a loan off early, and find the break-even point on mortgage points.',
-    longDescription: 'Mortly MD is a free mortgage calculator for Android and iOS. Three tabs cover the usual questions: Payment (monthly principal and interest, plus tax and insurance), Payoff (for example, paying a 30-year loan off in 15 years), and Points (when mortgage points break even). Version 1 collects no data: there is no account, no analytics, no advertising, and no network access. Numbers you enter stay on the device and are excluded from device backups. The first store release is still pending.',
+    longDescription: 'Mortimer MD is a free mortgage calculator for Android and iOS. Three tabs cover the usual questions: Payment (monthly principal and interest, plus tax and insurance), Payoff (for example, paying a 30-year loan off in 15 years), and Points (when mortgage points break even). Version 1 collects no data: there is no account, no analytics, no advertising, and no network access. Numbers you enter stay on the device and are excluded from device backups. The first store release is still pending.',
     technologies: ['ON DEVICE', 'OFFLINE', 'LOCAL STORAGE'],
     platforms: ['Android', 'iOS'],
     // Public listing URLs are not live yet. Paste them here when the first release ships.
