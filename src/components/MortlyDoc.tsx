@@ -9,7 +9,7 @@ export function MortlyDoc({
   lede,
   children,
   appSlug = 'mortlymd',
-  appName = 'Mortly MD',
+  appName = 'Mortimer MD',
 }: {
   kicker: string
   title: string

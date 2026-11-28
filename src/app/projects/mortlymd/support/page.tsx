@@ -4,9 +4,9 @@ import { getProjectById } from '@/lib/projects'
 import { MortlyDoc, MortlySection } from '@/components/MortlyDoc'
 
 export const metadata: Metadata = {
-  title: 'Mortly MD Support',
+  title: 'Mortimer MD Support',
   description:
-    'Support for Mortly MD, a free mortgage savings calculator. Contact markduenas@gmail.com.',
+    'Support for Mortimer MD, a free mortgage savings calculator. Contact markduenas@gmail.com.',
 }
 
 const CONTACT_EMAIL = 'markduenas@gmail.com'
@@ -15,10 +15,10 @@ const faqs = [
   {
     question: 'Where is my data stored?',
     answer:
-      'On the device only. Mortly MD does not upload what you type. Inputs are kept in local app storage and are excluded from device backups, including iCloud Backup and Android Auto Backup. Uninstalling the app, or clearing its storage, removes them. There is no account and no copy on a server.',
+      'On the device only. Mortimer MD does not upload what you type. Inputs are kept in local app storage and are excluded from device backups, including iCloud Backup and Android Auto Backup. Uninstalling the app, or clearing its storage, removes them. There is no account and no copy on a server.',
   },
   {
-    question: 'Does Mortly MD need the internet?',
+    question: 'Does Mortimer MD need the internet?',
     answer:
       'No. Version 1 makes no network calls. Payment, payoff, and points calculations run on the device, including when the device is offline.',
   },
@@ -51,8 +51,8 @@ export default function MortlySupportPage() {
   return (
     <MortlyDoc
       kicker="Support"
-      title="Mortly MD"
-      lede="Mortly MD is a free mortgage savings calculator for Android and iOS. It estimates a monthly payment, an early payoff, and the break-even point on mortgage points. It works offline and does not collect data."
+      title="Mortimer MD"
+      lede="Mortimer MD is a free mortgage savings calculator for Android and iOS. It estimates a monthly payment, an early payoff, and the break-even point on mortgage points. It works offline and does not collect data."
     >
       <MortlySection title="Contact">
         <p>
