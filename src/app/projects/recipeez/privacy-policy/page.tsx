@@ -45,10 +45,10 @@ const policySections: PolicySection[] = [
   {
     title: "Recipe & Photo Visibility and Sharing",
     content: [
-      "Recipes can be shared publicly via the recipe detail Share dialog and listed in discovery.",
+      "Recipes can be shared publicly via the recipe detail Share dialog and listed in discovery. When another user copies a public recipe, their private copy retains originalRecipeId and originalAuthor (the creator's user ID) for attribution.",
       "On current app builds, manually created recipes can default to PUBLIC visibility even if the public toggle is turned off, while OCR-imported recipes are saved as PRIVATE. Current Firestore security rules allow any signed-in user (including anonymous accounts) to read PUBLIC and LINK_ONLY recipes (and entries in public_recipes). Fixing that manual-creation default is tracked for a future update.",
       "Anyone with a recipe photo's download link can view it, and the app's current Firebase Storage rules allow any signed-in user (including anonymous accounts) to read recipe photos stored under recipe_images/.",
-      "Deleting an individual recipe removes the recipe document from Firestore, but does not necessarily remove the underlying Storage photo file immediately. Email markduenas@gmail.com if you need stored photo files deleted."
+      "Deleting a shared recipe removes your recipe document from Firestore, but does not automatically remove its shared copy from public/shared listings (public_recipes) and does not necessarily remove the underlying Storage photo file immediately. Set a shared recipe back to PRIVATE before deleting it, or email markduenas@gmail.com to request removal of a lingering public copy or stored photo file."
     ]
   },
   {
@@ -75,7 +75,8 @@ const policySections: PolicySection[] = [
     title: "Data Retention & Account Deletion",
     content: [
       "Your data (whether on an anonymous or linked account) is retained while your account remains active or until you request deletion.",
-      "Self-service in-app account deletion is not yet available. To request permanent deletion of your account and associated Firestore/Storage data, email markduenas@gmail.com. Deletion requests are processed within 30 days."
+      "Self-service in-app account deletion is not yet available. To request permanent deletion of your account and associated Firestore/Storage data (including any public_recipes copies), email markduenas@gmail.com. Deletion requests are processed within 30 days.",
+      "Deleting a shared recipe in the app does not automatically remove its copy from public_recipes or delete underlying Storage photo bytes immediately. Set a shared recipe back to PRIVATE before deleting, or email markduenas@gmail.com."
     ]
   },
   {
