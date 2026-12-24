@@ -45,7 +45,7 @@ const policySections: PolicySection[] = [
   {
     title: "Recipe & Photo Visibility and Sharing",
     content: [
-      "Recipes can be shared publicly via the recipe detail Share dialog and listed in discovery. When another user copies a public recipe, their private copy retains originalRecipeId and originalAuthor (the creator's user ID) for attribution.",
+      "Recipes can be shared publicly via the recipe detail Share dialog and listed in discovery. When another user copies a public recipe, their copy retains originalRecipeId and originalAuthor (the creator's user ID) for attribution. A copy made from a shared link can keep the original's visibility, including PUBLIC.",
       "On current app builds, manually created recipes can default to PUBLIC visibility even if the public toggle is turned off, while OCR-imported recipes are saved as PRIVATE. Current Firestore security rules allow any signed-in user (including anonymous accounts) to read PUBLIC and LINK_ONLY recipes (and entries in public_recipes). Fixing that manual-creation default is tracked for a future update.",
       "Anyone with a recipe photo's download link can view it, and the app's current Firebase Storage rules allow any signed-in user (including anonymous accounts) to read recipe photos stored under recipe_images/.",
       "Deleting a shared recipe removes your recipe document from Firestore, but does not automatically remove its shared copy from public/shared listings (public_recipes) and does not necessarily remove the underlying Storage photo file immediately. Set a shared recipe back to PRIVATE before deleting it, or email markduenas@gmail.com to request removal of a lingering public copy or stored photo file."
